@@ -1,6 +1,8 @@
 const root = document.documentElement;
 const progress = document.querySelector('.page-progress span');
 const heroImage = document.querySelector('.hero-image');
+const sideLinks = [...document.querySelectorAll('.side-index a')];
+const sideIndicator = document.querySelector('.side-line i');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const storedTheme = localStorage.getItem('klors-theme');
@@ -13,9 +15,9 @@ themeToggle?.addEventListener('click', () => {
 
 function updateScroll() {
   const max = root.scrollHeight - innerHeight;
-  if (progress) progress.style.width = `${max > 0 ? scrollY / max * 100 : 0}%`;
+  progress.style.width = `${max > 0 ? scrollY / max * 100 : 0}%`;
   document.querySelector('.site-header')?.classList.toggle('scrolled', scrollY > 18);
-  if (heroImage && !reducedMotion && scrollY < innerHeight * 1.2) {
+  if (!reducedMotion && scrollY < innerHeight * 1.2) {
     heroImage.style.transform = `scale(1.04) translate3d(0, ${scrollY * .09}px, 0)`;
   }
 }
@@ -40,6 +42,18 @@ if (!reducedMotion) {
   document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
 }
 
+const sectionObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    const index = sideLinks.findIndex(link => link.dataset.section === entry.target.id);
+    if (index < 0) return;
+    sideLinks.forEach(link => link.classList.remove('active'));
+    sideLinks[index].classList.add('active');
+    sideIndicator.style.transform = `translateY(${index * 32}px)`;
+  });
+}, { rootMargin: '-38% 0px -55%', threshold: 0 });
+document.querySelectorAll('[data-observe]').forEach(section => sectionObserver.observe(section));
+
 const menuButton = document.querySelector('.menu-toggle');
 const mobileMenu = document.querySelector('.mobile-menu');
 function closeMenu() {
@@ -48,7 +62,7 @@ function closeMenu() {
   mobileMenu.classList.remove('open');
   document.body.style.overflow = '';
 }
-menuButton?.addEventListener('click', () => {
+menuButton.addEventListener('click', () => {
   const open = menuButton.getAttribute('aria-expanded') === 'true';
   if (open) return closeMenu();
   menuButton.setAttribute('aria-expanded', 'true');
@@ -56,7 +70,7 @@ menuButton?.addEventListener('click', () => {
   mobileMenu.classList.add('open');
   document.body.style.overflow = 'hidden';
 });
-mobileMenu?.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
 
 if (!reducedMotion && matchMedia('(pointer:fine)').matches) {
   const glow = document.querySelector('.cursor-glow');
@@ -69,7 +83,7 @@ if (!reducedMotion && matchMedia('(pointer:fine)').matches) {
   const moveGlow = () => {
     currentX += (targetX - currentX) * .09;
     currentY += (targetY - currentY) * .09;
-    if (glow) glow.style.transform = `translate3d(${currentX - 210}px,${currentY - 210}px,0)`;
+    glow.style.transform = `translate3d(${currentX - 210}px,${currentY - 210}px,0)`;
     requestAnimationFrame(moveGlow);
   };
   moveGlow();
