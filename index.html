@@ -4,11 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="KLORS 的个人博客，记录电子信息工程、嵌入式开发、Linux、视觉算法与项目实践。" />
-    <meta name="theme-color" content="#11131a" />
+    <meta name="theme-color" content="#080b0f" />
     <title>KLORS / 个人博客</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Noto+Sans+SC:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="home.css" />
   </head>
   <body>
@@ -18,8 +18,8 @@
 
     <header class="site-header">
       <a class="brand" href="#home" aria-label="返回主页顶部">
-        <span class="brand-mark"><i></i><i></i><i></i><i></i></span>
-        <span class="brand-copy"><b>KLORS</b><small>PERSONAL / BLOG</small></span>
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <b>KLORS</b>
       </a>
       <nav class="desktop-nav" aria-label="站点栏目">
         <a href="index.html" aria-current="page">主页</a>
@@ -39,165 +39,131 @@
 
     <div class="mobile-menu" aria-hidden="true">
       <nav aria-label="移动端导航">
-        <a href="index.html"><span>01</span>主页</a>
-        <a href="embedded.html"><span>02</span>嵌入式专栏</a>
-        <a href="#skills"><span>03</span>技术栈</a>
-        <a href="https://github.com/Furfurxu" target="_blank" rel="noreferrer"><span>04</span>GitHub ↗</a>
+        <a href="index.html">主页</a>
+        <a href="embedded.html">嵌入式专栏</a>
+        <a href="#skills">技术栈</a>
+        <a href="https://github.com/Furfurxu" target="_blank" rel="noreferrer">GitHub ↗</a>
       </nav>
     </div>
 
-    <aside class="side-index" aria-label="页面目录">
-      <span class="side-line" aria-hidden="true"><i></i></span>
-      <nav>
-        <a class="active" href="#home" data-section="home"><b>01</b><span>首页</span></a>
-        <a href="#profile" data-section="profile"><b>02</b><span>简介</span></a>
-        <a href="#skills" data-section="skills"><b>03</b><span>技术栈</span></a>
-        <a href="#projects" data-section="projects"><b>04</b><span>项目</span></a>
-        <a href="#articles" data-section="articles"><b>05</b><span>文章</span></a>
-      </nav>
-    </aside>
-
     <main id="main">
-      <section class="hero" id="home" data-observe>
+      <section class="hero" id="home">
         <div class="hero-image" aria-hidden="true"></div>
         <div class="hero-shade" aria-hidden="true"></div>
-        <div class="hero-grid" aria-hidden="true"></div>
-        <div class="hero-noise" aria-hidden="true"></div>
-
         <div class="hero-content">
-          <div class="hero-label entrance"><span>PERSONAL BLOG</span><i></i><span>电子信息工程</span></div>
-          <h1 class="entrance" style="--delay:80ms">Klors 的<br /><em>个人博客</em></h1>
-          <p class="hero-summary entrance" style="--delay:150ms">中央民族大学电子信息工程专业大四学生。记录编程学习、课程笔记、嵌入式开发、Linux、计算机视觉与项目实践。</p>
-          <div class="hero-tags entrance" style="--delay:210ms"><span>C / C++</span><span>Python</span><span>Embedded</span><span>Linux</span></div>
-          <div class="hero-actions entrance" style="--delay:270ms">
-            <a class="solid-button magnetic" href="#profile">查看个人简介 <span>↓</span></a>
-            <a class="ghost-button" href="embedded.html">进入嵌入式专栏 <span>↗</span></a>
+          <h1 class="entrance">Klors 的<br /><em>个人博客</em></h1>
+          <p class="hero-summary entrance" style="--delay:120ms">中央民族大学电子信息工程专业学生。记录嵌入式开发、Linux、计算机视觉与项目实践。</p>
+          <div class="hero-actions entrance" style="--delay:220ms">
+            <a class="solid-button magnetic" href="#projects">查看项目</a>
+            <a class="ghost-button" href="embedded.html">嵌入式专栏 ↗</a>
           </div>
         </div>
-
-        <div class="hero-meta entrance" style="--delay:330ms">
-          <div><small>IDENTITY</small><b>KLORS</b></div>
-          <div><small>MAJOR</small><b>电子信息工程</b></div>
-          <div><small>STATUS</small><b><i></i>大四 / 毕业设计与考研复试</b></div>
-        </div>
-
-        <a class="scroll-entry" href="#profile"><span>SCROLL</span><i></i><b>进入主页</b></a>
-        <div class="hero-coordinates" aria-hidden="true">39°54′N / 116°23′E<br />KLORS.SPACE / INDEX</div>
       </section>
 
-      <section class="section profile-section technical-section" id="profile" data-observe>
-        <div class="section-kicker reveal"><span>02</span>PROFILE / 个人简介</div>
-        <div class="profile-compact reveal">
-          <div class="profile-main"><span>ABOUT KLORS</span><h2>电子信息工程专业<br />大四学生</h2></div>
-          <p>主要学习嵌入式系统、Linux、FPGA、计算机视觉与网络通信。本博客用于整理课程知识、开发过程和技术问题。</p>
-          <dl><div><dt>NAME</dt><dd>KLORS</dd></div><div><dt>FOCUS</dt><dd>工程实践 / 技术记录</dd></div></dl>
-          <a href="https://github.com/Furfurxu" target="_blank" rel="noreferrer">GITHUB / FURFURXU <span>↗</span></a>
+      <section class="section" id="profile">
+        <h2 class="reveal">关于我</h2>
+        <div class="profile reveal">
+          <p>主要学习嵌入式系统、Linux、FPGA、计算机视觉与网络通信。这个博客用来整理课程知识、开发过程和技术问题——把踩过的坑写下来，下次就能绕过去。</p>
+          <div class="profile-links">
+            <a href="https://github.com/Furfurxu" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="mailto:klors3314@gmail.com">klors3314@gmail.com</a>
+          </div>
         </div>
       </section>
 
-      <section class="section skills-section" id="skills" data-observe>
-        <div class="section-head reveal">
-          <div><span class="section-kicker"><b>03</b>CAPABILITIES / 技术栈</span><h2>技术方向</h2></div>
-          <p>基于当前学习与实践经历整理，<br />后续随项目持续更新。</p>
-        </div>
-
-        <div class="skill-bento">
-          <article class="skill-card platform-card reveal">
-            <div class="card-top"><span>01 / EMBEDDED PLATFORM</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v3h3v3h3v6h-3v3h-3v3H9v-3H6v-3H3V9h3V6h3V3Z"></path><path d="M9 9h6v6H9z"></path></svg></div>
+      <section class="section" id="skills">
+        <h2 class="reveal">技术方向</h2>
+        <div class="card-grid">
+          <article class="card reveal">
             <h3>嵌入式平台</h3>
-            <p>STM32 Cortex-M3/M4、RP2040 树莓派 Pico、STEP-MAX10 FPGA、i.MX6ULL、nRF52840、Altera Cyclone IV。</p>
-            <div class="chip-map" aria-hidden="true"><i></i><i></i><i></i><i></i><span>MCU<br />FPGA<br />SOC</span></div>
+            <p>STM32 Cortex-M3/M4、RP2040、STEP-MAX10 FPGA、i.MX6ULL、nRF52840、Altera Cyclone IV。</p>
           </article>
-
-          <article class="skill-card language-card reveal" style="--delay:60ms">
-            <div class="card-top"><span>02 / LANGUAGES</span><b>CODE</b></div>
+          <article class="card reveal">
             <h3>编程语言</h3>
-            <ul class="level-list">
-              <li><div><b>C / C++</b><small>熟悉</small></div><span><i style="--level:84%"></i></span></li>
-              <li><div><b>Python</b><small>熟悉</small></div><span><i style="--level:76%"></i></span></li>
-              <li><div><b>Verilog / VHDL</b><small>熟悉</small></div><span><i style="--level:68%"></i></span></li>
-              <li><div><b>Java / Assembly</b><small>了解</small></div><span><i style="--level:38%"></i></span></li>
-            </ul>
+            <p>C / C++、Python、Verilog / VHDL 熟悉；Java、汇编了解。</p>
           </article>
-
-          <article class="skill-card linux-card reveal">
-            <div class="card-top"><span>03 / LINUX</span><b>ARM</b></div>
+          <article class="card reveal">
             <h3>Linux 开发</h3>
             <p>Ubuntu 开发环境、交叉编译工具链、i.MX6ULL 驱动开发、Linux 内核编译与 Yocto 根文件系统构建。</p>
-            <pre aria-hidden="true"><code><span>$</span> make ARCH=arm
-<span>$</span> bitbake core-image
-<span>$</span> insmod driver.ko</code></pre>
           </article>
-
-          <article class="skill-card framework-card reveal" style="--delay:60ms">
-            <div class="card-top"><span>04 / FRAMEWORK</span><b>AI / NET</b></div>
-            <h3>框架与协议</h3>
-            <div class="tag-cloud"><span>OpenCV</span><span>YOLO</span><span>MediaPipe</span><span>TensorFlow</span><span>Qt5</span><span>TCP/IP</span><span>UDP</span></div>
-          </article>
-
-          <article class="skill-card tools-card reveal" style="--delay:120ms">
-            <div class="card-top"><span>05 / TOOLCHAIN</span><b>DEV</b></div>
-            <h3>开发工具</h3>
-            <p>Keil MDK、Quartus II、VS Code、Claude Code、STM32CubeMX、Multisim、嘉立创 EDA、Anaconda、CCS。</p>
-            <p class="hardware-line"><span></span>示波器 / 信号发生器 / 电烙铁</p>
+          <article class="card reveal">
+            <h3>框架、协议与工具</h3>
+            <p>OpenCV、YOLO、MediaPipe、TensorFlow、Qt5、TCP/IP、UDP；Keil MDK、Quartus II、STM32CubeMX、嘉立创 EDA。</p>
           </article>
         </div>
       </section>
 
-      <section class="section records-section" id="projects" data-observe>
-        <div class="section-head reveal">
-          <div><span class="section-kicker"><b>04</b>RECORDS / 经历</span><h2>项目与个人经历</h2></div>
-          <p>真实项目与经历记录，<br />持续更新中。</p>
-        </div>
-        <div class="record-grid">
-          <article class="empty-record reveal">
-            <span>PROJECT EXPERIENCE</span>
-            <div class="record-number">01</div>
-            <h3>项目经历</h3>
-            <p>STM32F103 驱动 AD9959 DDS 频率发生器（TI 2025 G 题），TFTLCD 触摸控制与串口调试；毕业设计为多域特征融合的数字调制信号识别与 PySide6 可视化系统。</p>
-            <a href="https://github.com/Furfurxu/stm32F1xx-ad9959" target="_blank" rel="noreferrer">VIEW ON GITHUB ↗</a>
+      <section class="section" id="projects">
+        <h2 class="reveal">项目</h2>
+        <div class="card-grid">
+          <article class="card reveal">
+            <h3>AD9959 DDS 频率发生器</h3>
+            <p>STM32F103ZET6 驱动 AD9959，TI 2025 G 题作品，TFTLCD 触摸控制与串口调试。</p>
+            <a class="card-link" href="https://github.com/Furfurxu/stm32F1xx-ad9959" target="_blank" rel="noreferrer">GitHub ↗</a>
           </article>
-          <article class="empty-record reveal" style="--delay:80ms">
-            <span>PERSONAL EXPERIENCE</span>
-            <div class="record-number">02</div>
-            <h3>个人经历</h3>
-            <p>曾用 TensorFlow、RNN 与 LSTM 做藏语说话人识别，参与大学生招生推荐系统（Python 爬虫、后端与微信小程序）开发。</p>
-            <a href="https://github.com/Furfurxu" target="_blank" rel="noreferrer">GITHUB / FURFURXU ↗</a>
+          <article class="card reveal">
+            <h3>数字调制信号识别系统</h3>
+            <p>毕业设计：多域特征融合 + SVM 分类，不同信噪比下实验验证，PySide6 桌面可视化。</p>
+          </article>
+          <article class="card reveal">
+            <h3>藏语说话人识别</h3>
+            <p>基于 TensorFlow、RNN 与 LSTM 的说话人识别实验；也参与过大学生招生推荐系统开发。</p>
+          </article>
+          <article class="card reveal">
+            <h3>这个博客</h3>
+            <p>无依赖静态站，记录电子信息工程、嵌入式开发与学习笔记。</p>
+            <a class="card-link" href="embedded.html">嵌入式专栏 ↗</a>
           </article>
         </div>
       </section>
 
-      <section class="section article-section" id="articles" data-observe>
-        <div class="section-head reveal">
-          <div><span class="section-kicker"><b>05</b>WRITING / 文章</span><h2>最近记录</h2></div>
-          <a href="embedded.html#notes">查看嵌入式专栏 <span>↗</span></a>
+      <section class="section" id="articles">
+        <div class="section-row reveal">
+          <h2>最近记录</h2>
+          <a href="embedded.html#notes">全部笔记 ↗</a>
         </div>
-        <div class="home-articles">
-          <a class="home-article reveal" href="embedded.html#notes">
-            <div class="article-date"><span>08</span><small>2026.08</small></div>
-            <div><span>STM32 / GPIO</span><h3>第一次点亮 STM32：从时钟树到 GPIO 的完整思路</h3></div>
-            <p>理解复位时钟控制、GPIO 工作模式和寄存器之间的关系。</p><b>↗</b>
+        <div class="article-list">
+          <a class="article-row reveal" href="embedded.html#notes">
+            <time datetime="2026-08-08">2026.08.08</time>
+            <div>
+              <h3>第一次点亮 STM32：从时钟树到 GPIO 的完整思路</h3>
+              <p>理解复位时钟控制、GPIO 工作模式和寄存器之间的关系。</p>
+            </div>
+            <span aria-hidden="true">↗</span>
           </a>
-          <a class="home-article reveal" href="embedded.html#notes">
-            <div class="article-date"><span>01</span><small>2026.08</small></div>
-            <div><span>C LANGUAGE</span><h3>指针、数组与内存地址</h3></div>
-            <p>使用内存模型整理 C 语言指针、数组与地址之间的关系。</p><b>↗</b>
+          <a class="article-row reveal" href="embedded.html#notes">
+            <time datetime="2026-08-01">2026.08.01</time>
+            <div>
+              <h3>指针、数组与内存地址</h3>
+              <p>使用内存模型整理 C 语言指针、数组与地址之间的关系。</p>
+            </div>
+            <span aria-hidden="true">↗</span>
           </a>
-          <a class="home-article reveal" href="embedded.html#notes">
-            <div class="article-date"><span>24</span><small>2026.07</small></div>
-            <div><span>COMMUNICATION</span><h3>I²C 总线通信过程</h3></div>
-            <p>整理起始、停止、寻址、读写和应答信号的完整通信过程。</p><b>↗</b>
+          <a class="article-row reveal" href="embedded.html#notes">
+            <time datetime="2026-07-24">2026.07.24</time>
+            <div>
+              <h3>I²C 总线通信过程</h3>
+              <p>整理起始、停止、寻址、读写和应答信号的完整通信过程。</p>
+            </div>
+            <span aria-hidden="true">↗</span>
           </a>
         </div>
       </section>
 
       <section class="closing">
-        <div><span>KLORS / PERSONAL BLOG</span><h2>学习内容，<br />按技术方向持续整理。</h2></div>
-        <nav><a href="#home">返回顶部 ↑</a><a href="embedded.html">嵌入式专栏 ↗</a><a href="https://github.com/Furfurxu" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
+        <h2 class="reveal">学习内容，<br />按技术方向持续整理。</h2>
+        <nav class="reveal">
+          <a href="#home">返回顶部 ↑</a>
+          <a href="embedded.html">嵌入式专栏 ↗</a>
+          <a href="https://github.com/Furfurxu" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
       </section>
     </main>
 
-    <footer><span>© 2026 KLORS</span><span>电子信息工程 / PERSONAL BLOG</span><a href="https://github.com/Furfurxu" target="_blank" rel="noreferrer">GITHUB ↗</a></footer>
+    <footer>
+      <span>© 2026 KLORS</span>
+      <a href="mailto:klors3314@gmail.com">klors3314@gmail.com</a>
+    </footer>
     <script src="home.js"></script>
   </body>
 </html>
