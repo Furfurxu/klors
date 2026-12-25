@@ -1,14 +1,14 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="light">
+<html lang="zh-CN" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="KLORS 的个人博客：中央民族大学电子信息工程大四学生，记录嵌入式开发、信号处理、Linux 与项目实践。" />
-    <meta name="theme-color" content="#faf8f4" />
+    <meta name="description" content="KLORS 的个人博客，记录电子信息工程、嵌入式开发、Linux、视觉算法与项目实践。" />
+    <meta name="theme-color" content="#11131a" />
     <title>KLORS / 个人博客</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Noto+Sans+SC:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="home.css" />
   </head>
   <body>
@@ -18,7 +18,7 @@
 
     <header class="site-header">
       <a class="brand" href="#home" aria-label="返回主页顶部">
-        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand-mark"><i></i><i></i><i></i><i></i></span>
         <span class="brand-copy"><b>KLORS</b><small>PERSONAL / BLOG</small></span>
       </a>
       <nav class="desktop-nav" aria-label="站点栏目">
@@ -59,36 +59,38 @@
 
     <main id="main">
       <section class="hero" id="home" data-observe>
+        <div class="hero-image" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-noise" aria-hidden="true"></div>
+
         <div class="hero-content">
           <div class="hero-label entrance"><span>PERSONAL BLOG</span><i></i><span>电子信息工程</span></div>
           <h1 class="entrance" style="--delay:80ms">Klors 的<br /><em>个人博客</em></h1>
-          <p class="hero-summary entrance" style="--delay:150ms">中央民族大学电子信息工程专业大四学生。记录编程学习、课程笔记、嵌入式开发、信号处理与项目实践。</p>
-          <div class="hero-tags entrance" style="--delay:210ms"><span>C / C++</span><span>Python</span><span>Embedded</span><span>Signal Processing</span></div>
+          <p class="hero-summary entrance" style="--delay:150ms">中央民族大学电子信息工程专业大四学生。记录编程学习、课程笔记、嵌入式开发、Linux、计算机视觉与项目实践。</p>
+          <div class="hero-tags entrance" style="--delay:210ms"><span>C / C++</span><span>Python</span><span>Embedded</span><span>Linux</span></div>
           <div class="hero-actions entrance" style="--delay:270ms">
-            <a class="solid-button magnetic" href="#projects">查看项目 <span>↓</span></a>
+            <a class="solid-button magnetic" href="#profile">查看个人简介 <span>↓</span></a>
             <a class="ghost-button" href="embedded.html">进入嵌入式专栏 <span>↗</span></a>
           </div>
-          <div class="hero-meta entrance" style="--delay:330ms">
-            <div><small>IDENTITY</small><b>KLORS</b></div>
-            <div><small>MAJOR</small><b>电子信息工程</b></div>
-            <div><small>STATUS</small><b><i></i>大四 / 毕业设计与考研复试</b></div>
-          </div>
         </div>
-        <div class="hero-figure entrance" style="--delay:200ms">
-          <div class="hero-image" role="img" aria-label="博客主页配图"></div>
-          <p class="hero-caption"><span>BEIJING · 39°54′N / 116°23′E</span><span>KLORS / INDEX</span></p>
+
+        <div class="hero-meta entrance" style="--delay:330ms">
+          <div><small>IDENTITY</small><b>KLORS</b></div>
+          <div><small>MAJOR</small><b>电子信息工程</b></div>
+          <div><small>STATUS</small><b><i></i>大四 / 毕业设计与考研复试</b></div>
         </div>
+
+        <a class="scroll-entry" href="#profile"><span>SCROLL</span><i></i><b>进入主页</b></a>
+        <div class="hero-coordinates" aria-hidden="true">39°54′N / 116°23′E<br />KLORS.SPACE / INDEX</div>
       </section>
 
-      <section class="section profile-section" id="profile" data-observe>
+      <section class="section profile-section technical-section" id="profile" data-observe>
         <div class="section-kicker reveal"><span>02</span>PROFILE / 个人简介</div>
         <div class="profile-compact reveal">
           <div class="profile-main"><span>ABOUT KLORS</span><h2>电子信息工程专业<br />大四学生</h2></div>
-          <p>就读于中央民族大学，主要学习嵌入式系统、信号与系统、通信原理、数字信号处理与机器学习。本博客用于整理课程知识、开发过程和技术问题。</p>
-          <dl>
-            <div><dt>SCHOOL</dt><dd>中央民族大学</dd></div>
-            <div><dt>FOCUS</dt><dd>工程实践 / 技术记录</dd></div>
-          </dl>
+          <p>主要学习嵌入式系统、Linux、FPGA、计算机视觉与网络通信。本博客用于整理课程知识、开发过程和技术问题。</p>
+          <dl><div><dt>NAME</dt><dd>KLORS</dd></div><div><dt>FOCUS</dt><dd>工程实践 / 技术记录</dd></div></dl>
           <a href="https://github.com/Furfurxu" target="_blank" rel="noreferrer">GITHUB / FURFURXU <span>↗</span></a>
         </div>
       </section>
@@ -144,35 +146,23 @@
 
       <section class="section records-section" id="projects" data-observe>
         <div class="section-head reveal">
-          <div><span class="section-kicker"><b>04</b>PROJECTS / 项目</span><h2>项目经历</h2></div>
-          <p>真实做过的项目，<br />按完成度持续更新。</p>
+          <div><span class="section-kicker"><b>04</b>RECORDS / 经历</span><h2>项目与个人经历</h2></div>
+          <p>真实项目与经历记录，<br />持续更新中。</p>
         </div>
         <div class="record-grid">
-          <article class="project-card reveal">
-            <div class="card-top"><span>EMBEDDED / DDS</span><b>TI 2025 · G 题</b></div>
+          <article class="empty-record reveal">
+            <span>PROJECT EXPERIENCE</span>
             <div class="record-number">01</div>
-            <h3>STM32 + AD9959 频率发生器</h3>
-            <p>基于 STM32F103ZET6 驱动 AD9959 DDS 芯片实现信号发生，配合正点原子 TFTLCD 触摸屏做可视化控制，并通过串口完成调试。</p>
-            <div class="project-tags"><span>STM32F103</span><span>AD9959</span><span>TFTLCD</span></div>
-            <a class="project-link" href="https://github.com/Furfurxu/stm32F1xx-ad9959" target="_blank" rel="noreferrer">查看仓库 <span>↗</span></a>
+            <h3>项目经历</h3>
+            <p>STM32F103 驱动 AD9959 DDS 频率发生器（TI 2025 G 题），TFTLCD 触摸控制与串口调试；毕业设计为多域特征融合的数字调制信号识别与 PySide6 可视化系统。</p>
+            <a href="https://github.com/Furfurxu/stm32F1xx-ad9959" target="_blank" rel="noreferrer">VIEW ON GITHUB ↗</a>
           </article>
-
-          <article class="project-card reveal" style="--delay:60ms">
-            <div class="card-top"><span>GRADUATION PROJECT</span><b>进行中</b></div>
+          <article class="empty-record reveal" style="--delay:80ms">
+            <span>PERSONAL EXPERIENCE</span>
             <div class="record-number">02</div>
-            <h3>数字调制信号识别与可视化系统</h3>
-            <p>毕业设计：对数字调制 IQ 信号做多域特征提取与融合筛选，用 SVM 完成调制方式分类，并在不同信噪比下验证；配套 PySide6 桌面可视化软件。</p>
-            <div class="project-tags"><span>Python</span><span>SVM</span><span>PySide6</span></div>
-            <span class="project-status">毕业设计 · 开发中</span>
-          </article>
-
-          <article class="project-card reveal" style="--delay:120ms">
-            <div class="card-top"><span>MACHINE LEARNING</span><b>课程 / 实践</b></div>
-            <div class="record-number">03</div>
-            <h3>藏语说话人识别</h3>
-            <p>使用 TensorFlow 2.0 搭建 RNN / LSTM 模型，对藏语语音做说话人识别，是把深度学习落到具体语料上的一次完整实践。</p>
-            <div class="project-tags"><span>TensorFlow</span><span>RNN</span><span>LSTM</span></div>
-            <span class="project-status">另有大学生招生推荐系统项目（爬虫 / 后端 / 微信小程序）</span>
+            <h3>个人经历</h3>
+            <p>曾用 TensorFlow、RNN 与 LSTM 做藏语说话人识别，参与大学生招生推荐系统（Python 爬虫、后端与微信小程序）开发。</p>
+            <a href="https://github.com/Furfurxu" target="_blank" rel="noreferrer">GITHUB / FURFURXU ↗</a>
           </article>
         </div>
       </section>
@@ -203,21 +193,11 @@
 
       <section class="closing">
         <div><span>KLORS / PERSONAL BLOG</span><h2>学习内容，<br />按技术方向持续整理。</h2></div>
-        <nav>
-          <a href="#home">返回顶部 ↑</a>
-          <a href="embedded.html">嵌入式专栏 ↗</a>
-          <a href="mailto:klors3314@gmail.com">邮件联系 ↗</a>
-          <a href="https://github.com/Furfurxu" target="_blank" rel="noreferrer">GitHub ↗</a>
-        </nav>
+        <nav><a href="#home">返回顶部 ↑</a><a href="embedded.html">嵌入式专栏 ↗</a><a href="https://github.com/Furfurxu" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
       </section>
     </main>
 
-    <footer>
-      <span>© 2026 KLORS</span>
-      <span>电子信息工程 / PERSONAL BLOG</span>
-      <a href="mailto:klors3314@gmail.com">EMAIL ↗</a>
-      <a href="https://github.com/Furfurxu" target="_blank" rel="noreferrer">GITHUB ↗</a>
-    </footer>
+    <footer><span>© 2026 KLORS</span><span>电子信息工程 / PERSONAL BLOG</span><a href="https://github.com/Furfurxu" target="_blank" rel="noreferrer">GITHUB ↗</a></footer>
     <script src="home.js"></script>
   </body>
 </html>
