@@ -5,12 +5,12 @@ const sideLinks = [...document.querySelectorAll('.side-index a')];
 const sideIndicator = document.querySelector('.side-line i');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-const storedTheme = localStorage.getItem('klors-home-theme');
+const storedTheme = localStorage.getItem('klors-theme');
 if (storedTheme) root.dataset.theme = storedTheme;
 const themeToggle = document.querySelector('.theme-toggle');
 themeToggle?.addEventListener('click', () => {
   root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-  localStorage.setItem('klors-home-theme', root.dataset.theme);
+  localStorage.setItem('klors-theme', root.dataset.theme);
 });
 
 function updateScroll() {

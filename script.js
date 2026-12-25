@@ -6,11 +6,11 @@ const glow = document.querySelector('.cursor-glow');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Theme
-const savedTheme = localStorage.getItem('field-notes-theme');
+const savedTheme = localStorage.getItem('klors-theme');
 if (savedTheme) root.dataset.theme = savedTheme;
 document.querySelector('.theme-toggle').addEventListener('click', () => {
   root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-  localStorage.setItem('field-notes-theme', root.dataset.theme);
+  localStorage.setItem('klors-theme', root.dataset.theme);
 });
 
 // Header and page progress
